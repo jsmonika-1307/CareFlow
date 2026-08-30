@@ -1,0 +1,143 @@
+/* Settings & Governance Page Styles */
+.settings-page {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.settings-card {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.settings-section h3 {
+  font-size: 16px;
+  margin-bottom: 6px;
+}
+
+.section-desc {
+  font-size: 13px;
+  color: var(--text-muted);
+  margin-bottom: 16px;
+}
+
+.role-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.role-option-card {
+  background: rgba(7, 11, 22, 0.7);
+  border: 1px solid var(--border-card);
+  border-radius: var(--radius-panel);
+  padding: 16px;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 12px;
+  transition: all 0.2s ease;
+}
+
+.role-option-card:hover {
+  border-color: var(--accent-from);
+}
+
+.role-option-card.selected {
+  border-color: var(--accent-from);
+  background: rgba(47, 212, 232, 0.05);
+  box-shadow: 0 0 16px rgba(47, 212, 232, 0.15);
+}
+
+.role-option-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.role-title {
+  font-weight: 700;
+  font-size: 14px;
+}
+
+.role-desc {
+  font-size: 12px;
+  color: var(--text-secondary);
+  line-height: 1.5;
+}
+
+.role-actor-name {
+  font-size: 11px;
+  color: var(--text-muted);
+  font-weight: 600;
+}
+
+.pillars-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+
+.pillar-card {
+  background: var(--bg-input);
+  border: 1px solid var(--border-card);
+  border-radius: var(--radius-panel);
+  padding: 18px;
+}
+
+.pillar-icon {
+  font-size: 24px;
+  margin-bottom: 8px;
+}
+
+.pillar-card h4 {
+  font-size: 14px;
+  margin-bottom: 6px;
+}
+
+.pillar-card p {
+  font-size: 12px;
+  color: var(--text-secondary);
+  line-height: 1.5;
+}
+
+.deployment-path-box {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  background: var(--bg-input);
+  border: 1px solid var(--border-card);
+  border-radius: var(--radius-panel);
+  padding: 20px;
+}
+
+.dep-step {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.step-num {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: var(--accent-gradient);
+  color: #070b16;
+  font-weight: 800;
+  font-size: 13px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.dep-step strong {
+  font-size: 14px;
+  color: var(--text-primary);
+}
+
+.dep-step p {
+  font-size: 12px;
+  color: var(--text-muted);
+}

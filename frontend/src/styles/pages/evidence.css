@@ -1,0 +1,337 @@
+/* Evidence Review Page Styles */
+.review-page {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.case-selector-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 24px;
+}
+
+.selector-left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.selector-left select {
+  min-width: 320px;
+}
+
+.selector-right {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.progress-pill {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 180px;
+}
+
+.progress-text {
+  font-size: 11px;
+  color: var(--text-muted);
+  font-weight: 600;
+}
+
+.progress-bar-bg {
+  height: 6px;
+  background: var(--bg-deep);
+  border-radius: 3px;
+  overflow: hidden;
+  border: 1px solid var(--border-card);
+}
+
+.progress-bar-fill {
+  height: 100%;
+  background: var(--accent-gradient);
+  transition: width 0.3s ease;
+}
+
+.split-view-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.transcript-panel {
+  display: flex;
+  flex-direction: column;
+  min-height: 540px;
+}
+
+.transcript-content-box {
+  background: var(--bg-input);
+  border: 1px solid var(--border-card);
+  border-radius: var(--radius-panel);
+  padding: 20px;
+  font-size: 15px;
+  line-height: 1.8;
+  color: var(--text-primary);
+  flex: 1;
+  overflow-y: auto;
+  white-space: pre-wrap;
+}
+
+.facts-panel {
+  display: flex;
+  flex-direction: column;
+  height: 640px;
+}
+
+.panel-tabs-row {
+  display: flex;
+  gap: 8px;
+  border-bottom: 1px solid var(--border-card);
+  padding-bottom: 12px;
+  margin-bottom: 16px;
+}
+
+.tab-btn {
+  background: transparent;
+  border: none;
+  color: var(--text-muted);
+  font-weight: 600;
+  font-size: 14px;
+  padding: 6px 12px;
+  cursor: pointer;
+  border-radius: var(--radius-btn);
+  transition: all 0.2s ease;
+}
+
+.tab-btn.active {
+  background: var(--bg-card-hover);
+  color: var(--accent-from);
+  box-shadow: 0 0 10px rgba(47, 212, 232, 0.15);
+}
+
+.facts-scroll-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  flex: 1;
+  overflow-y: auto;
+  padding-right: 4px;
+}
+
+.fact-card {
+  background: rgba(7, 11, 22, 0.7);
+  border: 1px solid var(--border-card);
+  border-radius: var(--radius-panel);
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  transition: all 0.2s ease;
+}
+
+.fact-card:hover, .fact-card.hovered {
+  border-color: var(--accent-from);
+  box-shadow: 0 0 16px rgba(47, 212, 232, 0.15);
+  transform: translateX(2px);
+}
+
+.fact-card.status-approved {
+  border-left: 4px solid var(--success-text);
+}
+
+.fact-card.status-rejected {
+  border-left: 4px solid var(--danger-text);
+  opacity: 0.6;
+}
+
+.fact-card.status-pending {
+  border-left: 4px solid var(--warning-text);
+}
+
+.fact-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.fact-type-chip {
+  font-size: 10px;
+  font-weight: 800;
+  padding: 2px 8px;
+  border-radius: 4px;
+  letter-spacing: 0.05em;
+}
+
+.type-symptom { background: rgba(245, 166, 35, 0.15); color: var(--warning-text); }
+.type-medication { background: rgba(34, 197, 94, 0.15); color: var(--success-text); }
+.type-history { background: rgba(56, 189, 248, 0.15); color: var(--info-text); }
+
+.fact-value-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.fact-value {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: 15px;
+}
+
+.fact-meta-chip {
+  font-size: 11px;
+  background: var(--bg-card);
+  border: 1px solid var(--border-card);
+  padding: 2px 6px;
+  border-radius: 4px;
+  color: var(--text-secondary);
+}
+
+.date-chip {
+  color: var(--accent-from);
+  border-color: rgba(47, 212, 232, 0.3);
+}
+
+.fact-evidence-quote {
+  font-size: 12px;
+  color: var(--text-muted);
+  font-style: italic;
+  background: rgba(0, 0, 0, 0.2);
+  padding: 6px 10px;
+  border-radius: 6px;
+}
+
+.quote-label {
+  font-weight: 600;
+  font-style: normal;
+}
+
+.fact-actions-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 4px;
+}
+
+.action-buttons {
+  display: flex;
+  gap: 6px;
+}
+
+.status-pill-sm {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+}
+
+.status-approved { color: var(--success-text); }
+.status-rejected { color: var(--danger-text); }
+.status-pending { color: var(--warning-text); }
+
+.inline-edit-form {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.edit-grid-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+
+.edit-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.timeline-container {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.timeline-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.timeline-item {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+}
+
+.timeline-date-col {
+  display: flex;
+  flex-direction: column;
+  width: 90px;
+}
+
+.timeline-date {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--accent-from);
+}
+
+.timeline-seq {
+  font-size: 10px;
+  color: var(--text-muted);
+}
+
+.timeline-card {
+  flex: 1;
+  background: var(--bg-input);
+  border: 1px solid var(--border-card);
+  padding: 10px 14px;
+  border-radius: var(--radius-btn);
+}
+
+.timeline-val {
+  font-weight: 700;
+  font-size: 14px;
+}
+
+.timeline-ev {
+  font-size: 11px;
+  color: var(--text-muted);
+  font-style: italic;
+}
+
+.review-footer-bar {
+  margin-top: 16px;
+  padding-top: 16px;
+  border-top: 1px solid var(--border-card);
+}
+
+.btn-full {
+  width: 100%;
+}
+
+.verified-output-card {
+  margin-top: 20px;
+  background: linear-gradient(135deg, rgba(15, 42, 29, 0.3) 0%, rgba(14, 21, 38, 0.9) 100%);
+  border-color: var(--success-border);
+}
+
+.verified-story-box {
+  background: var(--bg-input);
+  border: 1px solid var(--border-card);
+  border-radius: var(--radius-panel);
+  padding: 20px;
+  font-size: 16px;
+  line-height: 1.7;
+  color: #e2e8f0;
+}
+
+.export-btns {
+  display: flex;
+  gap: 8px;
+}
